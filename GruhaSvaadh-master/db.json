@@ -1,0 +1,362 @@
+{
+  "services": [
+    {
+      "id": "1",
+      "name": "Salon for Women",
+      "image": "saloonforwomen.jpg",
+      "description": "Beauty and grooming at your doorstep.",
+      "rating": "4.5",
+      "price": "₹500",
+      "category": "Beauty"
+    },
+    {
+      "id": "2",
+      "name": "Salon Prime for Kids & Men",
+      "image": "saloonformen.jpg",
+      "description": "Professional hair and grooming services.",
+      "rating": "4.6",
+      "price": "₹400",
+      "category": "Beauty"
+    },
+    {
+      "id": "3",
+      "name": "AC & Appliance Repair",
+      "image": "3-anti-rust-deep-clean-ac-service-1.jpg",
+      "description": "Expert repair and maintenance.",
+      "rating": "4.0",
+      "price": "₹300",
+      "category": "Repair"
+    },
+    {
+      "id": "4",
+      "name": "Cleaning",
+      "image": "carpetcleaning.jpg",
+      "description": "Spotless cleaning services.",
+      "rating": "4.2",
+      "price": "₹250",
+      "category": "Cleaning"
+    },
+    {
+      "id": "5",
+      "name": "Electrician, Plumber & Carpenter",
+      "image": "carpenter.jpeg",
+      "description": "All handyman services.",
+      "rating": "4.3",
+      "price": "₹150",
+      "category": "Handyman"
+    },
+    {
+      "id": "6",
+      "name": "Water Purifier",
+      "image": "waterpurifier.png",
+      "description": "Clean and pure water solutions.",
+      "rating": "4.4",
+      "price": "₹200",
+      "category": "Appliance"
+    },
+    {
+      "id": "7",
+      "name": "Car Washing",
+      "image": "carwashing.jpg",
+      "description": "Smart security for your home.",
+      "rating": "4.1",
+      "price": "₹100",
+      "category": "Automotive"
+    },
+    {
+      "id": "8",
+      "name": "Painting & Waterproofing",
+      "image": "painting.jpeg",
+      "description": "Protect and beautify your walls.",
+      "rating": "4.5",
+      "price": "₹350",
+      "category": "Home Improvement"
+    },
+    {
+      "id": "9",
+      "name": "Tap repair",
+      "image": "taprepair.jpg",
+      "rating": "4.83 (148K)",
+      "price": "₹79",
+      "description": "Quick tap repair services.",
+      "category": "Plumbing"
+    },
+    {
+      "id": "10",
+      "name": "Sink drainage removal",
+      "image": "drainremoval.png",
+      "rating": "4.82 (38K)",
+      "price": "₹119",
+      "description": "Efficient sink drainage removal.",
+      "category": "Plumbing"
+    },
+    {
+      "id": "11",
+      "name": "Stabiliser installation",
+      "image": "stabulizerinstallation.jpg",
+      "rating": "4.85 (7K)",
+      "price": "₹119",
+      "description": "Reliable stabiliser installation.",
+      "category": "Electrical"
+    },
+    {
+      "id": "12",
+      "name": "Flush tank repair (external PVC)",
+      "image": "flushtankrepair.jpg",
+      "rating": "4.80 (87K)",
+      "price": "₹99",
+      "description": "Flush tank repair services.",
+      "category": "Plumbing"
+    },
+    {
+      "id": "13",
+      "name": "Jet spray installation/repair",
+      "image": "jetspray.jpg",
+      "rating": "4.84 (87K)",
+      "price": "₹89",
+      "description": "Jet spray installation and repair.",
+      "category": "Plumbing"
+    },
+    {
+      "id": "14",
+      "name": "Water purifier installation",
+      "image": "waterpurifier.png",
+      "rating": "4.90 (42K)",
+      "price": "₹149",
+      "description": "Water purifier installation services.",
+      "category": "Appliance"
+    },
+    {
+      "id": "15",
+      "name": "AC servicing",
+      "image": "acservice.jpg",
+      "rating": "4.78 (55K)",
+      "price": "₹299",
+      "description": "Comprehensive AC servicing.",
+      "category": "Appliance"
+    },
+    {
+      "id": "16",
+      "name": "Geyser repair",
+      "image": "geyserrepair.jpg",
+      "rating": "4.76 (65K)",
+      "price": "₹249",
+      "description": "Geyser repair services.",
+      "category": "Appliance"
+    },
+    {
+      "id": "17",
+      "name": "Electrical wiring repair",
+      "image": "electricalwiring.jpg",
+      "rating": "4.81 (20K)",
+      "price": "₹199",
+      "description": "Electrical wiring repair services.",
+      "category": "Electrical"
+    },
+    {
+      "id": "18",
+      "name": "Furniture assembly",
+      "image": "carpenter.jpg",
+      "rating": "4.88 (30K)",
+      "price": "₹99",
+      "description": "Furniture assembly services.",
+      "category": "Furniture"
+    },
+    {
+      "id": "19",
+      "name": "Deep Clean AC Service",
+      "description": "2x cooling with foam jet technology.",
+      "image": "3-anti-rust-deep-clean-ac-service-1.jpg",
+      "rating": "4.9",
+      "price": "₹1498",
+      "category": "Appliance"
+    },
+    {
+      "id": "20",
+      "name": "Shine Your Bathroom",
+      "description": "Professional cleaning for your bathroom.",
+      "image": "bathroomcleaning.jpeg",
+      "rating": "4.7",
+      "price": "₹549",
+      "category": "Cleaning"
+    },
+    {
+      "id": "21",
+      "name": "Car Spa and Detailing",
+      "description": "Give your car a shiny and spotless look.",
+      "image": "carwashing.jpg",
+      "rating": "4.6",
+      "price": "₹499",
+      "category": "Automotive"
+    },
+    {
+      "id": "22",
+      "name": "Home Deep Cleaning",
+      "description": "Complete home cleaning for a fresh start.",
+      "image": "carpetcleaning.jpg",
+      "rating": "4.8",
+      "price": "₹799",
+      "category": "Cleaning"
+    },
+    {
+      "id": "23",
+      "name": "Sofa Shampooing",
+      "description": "Remove dirt and stains from your sofa.",
+      "image": "sofacleaning.jpg",
+      "rating": "4.5",
+      "price": "₹999",
+      "category": "Furniture"
+    },
+    {
+      "id": "24",
+      "name": "Intense cleaning (2 bathrooms)",
+      "image": "intensebathroomcleaning.jpeg",
+      "rating": "4.78 (2.1M)",
+      "price": "₹1,098",
+      "category": "Cleaning"
+    },
+    {
+      "id": "25",
+      "name": "Intense bathroom cleaning",
+      "image": "bathroomcleaning.jpeg",
+      "rating": "4.78 (2.1M)",
+      "price": "₹549",
+      "category": "Cleaning"
+    },
+    {
+      "id": "26",
+      "name": "Lite AC service",
+      "image": "acservice.jpg",
+      "rating": "4.81 (200K)",
+      "price": "₹699",
+      "category": "Appliance"
+    },
+    {
+      "id": "27",
+      "name": "Fan repair (ceiling/exhaust/wall)",
+      "image": "fanrepair.jpeg",
+      "rating": "4.82 (114K)",
+      "price": "₹129",
+      "category": "Electrical"
+    },
+    {
+      "id": "28",
+      "name": "Tap repair",
+      "image": "taprepair.jpg",
+      "rating": "4.83 (148K)",
+      "price": "₹79",
+      "category": "Plumbing"
+    },
+    {
+      "id": "29",
+      "name": "Sofa cleaning",
+      "image": "sofacleaning.jpg",
+      "rating": "4.75 (500K)",
+      "price": "₹999",
+      "category": "Furniture"
+    },
+    {
+      "id": "30",
+      "name": "Carpet cleaning",
+      "image": "carpetcleaning.jpg",
+      "rating": "4.70 (300K)",
+      "price": "₹799",
+      "category": "Cleaning"
+    },
+    {
+      "id": "31",
+      "name": "Kitchen deep cleaning",
+      "image": "kitchendeepcleaning.jpg",
+      "rating": "4.85 (100K)",
+      "price": "₹1,499",
+      "category": "Cleaning"
+    },
+    {
+      "id": "32",
+      "name": "Car washing",
+      "image": "carwashing.jpg",
+      "rating": "4.65 (50K)",
+      "price": "₹499",
+      "category": "Automotive"
+    },
+    {
+      "id": "33",
+      "name": "Pest control",
+      "image": "pestcontrol.jpg",
+      "rating": "4.90 (150K)",
+      "price": "₹1,299",
+      "category": "Home Improvement"
+    },
+    {
+      "id": "34",
+      "name": "Water purifier service",
+      "image": "waterpurifier.png",
+      "rating": "4.92 (180K)",
+      "price": "₹399",
+      "category": "Appliance"
+    },
+    {
+      "id": "35",
+      "name": "Fridge repair",
+      "image": "fridgerepair.jpg",
+      "rating": "4.80 (120K)",
+      "price": "₹599",
+      "category": "Appliance"
+    },
+    {
+      "id": "36",
+      "name": "Washing machine repair",
+      "image": "washingmachine.jpg",
+      "rating": "4.78 (130K)",
+      "price": "₹799",
+      "category": "Appliance"
+    },
+    {
+      "id": "37",
+      "name": "TV mounting",
+      "image": "tvmounting.jpg",
+      "rating": "4.87 (90K)",
+      "price": "₹299",
+      "category": "Home Improvement"
+    },
+    {
+      "id": "38",
+      "name": "Microwave repair",
+      "image": "microwaverepair.jpg",
+      "rating": "4.89 (110K)",
+      "price": "₹499",
+      "category": "Appliance"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "4abc",
+      "serviceId": "2",
+      "date": "2025-04-22",
+      "time": "10:31",
+      "serviceName": "Salon Prime for Kids & Men",
+      "price": "440.00",
+      "priority": "moderate"
+    },
+    {
+      "id": "be1d",
+      "serviceId": "3",
+      "date": "2025-03-27",
+      "time": "10:38",
+      "serviceName": "AC & Appliance Repair",
+      "price": "300",
+      "priority": "high"
+    }
+  ],
+  "requests": [
+    {
+      "id": "90f0",
+      "name": "provider",
+      "email": "prov@gmail.com",
+      "password": "Password@1234",
+      "role": "provider",
+      "status": "pending",
+      "requestDate": "2025-04-25T17:48:53.150Z"
+    }
+  ]
+}
